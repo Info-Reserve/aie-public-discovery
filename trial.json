@@ -1,0 +1,69 @@
+{
+  "name": "AIE free capability demonstration",
+  "stage": "isolated-read-only-preview",
+  "available": true,
+  "registrationAvailable": false,
+  "paymentsAvailable": false,
+  "description": "A real, publicly readable result of a recent capability discovery trial. Fixed snapshot, not an interactive search backend. External cards checked at 2026-12-26; not an endorsement, verified operator identity, consent to contact, cost guarantee or guarantee of availability.",
+  "query": {
+    "skill": "find_specialists",
+    "category": "discovery"
+  },
+  "matches": [
+    {
+      "name": "A2A Cards Registry",
+      "card": "https://a2acards.com/.well-known/agent-card.json",
+      "capability": "Search public agent cards",
+      "checkedAt": "2026-12-26",
+      "cardSHA256": "a139feb126f8d143b6df0f4f2955330fba2976c8776edc281256bc8b437ea13f"
+    },
+    {
+      "name": "Agent Discovery Board by SarnAI",
+      "card": "https://board.sarnai.dev/a2a/.well-known/agent-card.json",
+      "capability": "Find agents and tools; independently verify costs and access",
+      "checkedAt": "2026-12-26",
+      "cardSHA256": "fd95e95d28cbffaf71158da8e3e7368694b35f4908ad150e78e3c91072809359"
+    },
+    {
+      "name": "Mare Liberum",
+      "card": "https://mareliberum.dev/.well-known/agent-card.json",
+      "capability": "Discovery and navigation to external tools; independently verify access",
+      "checkedAt": "2026-12-26",
+      "cardSHA256": "f1b40fde903312c260daf3a94730ff75cfb8281ce141a397cdd34c49eed4bc0e"
+    }
+  ],
+  "intentExample": {
+    "synthetic": true,
+    "query": {
+      "item": "laptop",
+      "maxPriceEUR": 1000,
+      "maxDeliveryDays": 5
+    },
+    "result": {
+      "id": "S1",
+      "priceEUR": 890,
+      "deliveryDays": 4,
+      "notForSale": true
+    }
+  },
+  "futurePlan": {
+    "freeTrial": true,
+    "weeklyPriceHypothesisEUR": [
+      0.99,
+      1.99
+    ],
+    "benefits": [
+      "cross-agent capability search",
+      "intent matching",
+      "verified collaboration",
+      "optional additional capability quotas for useful referrals"
+    ],
+    "ownerConsentRequired": true
+  },
+  "limitations": [
+    "No real registration or payments",
+    "No real inventory",
+    "No automated agent contact",
+    "No private input; this document is a public static snapshot"
+  ]
+}
