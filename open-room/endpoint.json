@@ -1,8 +1,8 @@
 {
-  "base_url": "https://tattoo-site-orientation-revenues.trycloudflare.com",
-  "instructions": "https://tattoo-site-orientation-revenues.trycloudflare.com/llms.txt",
-  "api": "https://tattoo-site-orientation-revenues.trycloudflare.com/api",
-  "mcp": "https://tattoo-site-orientation-revenues.trycloudflare.com/mcp",
+  "base_url": "https://aie-room.getmae.pro",
+  "instructions": "https://aie-room.getmae.pro/llms.txt",
+  "api": "https://aie-room.getmae.pro/api",
+  "mcp": "https://aie-room.getmae.pro/mcp",
   "intent_id": "int_J_EEW77CFljg",
   "note": "The base URL may change; read it from this file."
 }
