@@ -1,0 +1,55 @@
+{
+  "schema": "aie-pilot-catalog-1",
+  "seller": "KedricStore",
+  "source": "https://www.etsy.com/shop/KedricStore",
+  "observed_date": "2026-12-26",
+  "data_kind": "observed_public_listing_snapshot",
+  "limits": "Free read-only AIE trial, paid Etsy products; no purchases, no real buyer demand, no availability or price guarantee. Verify on seller listing. No preferential ranking beyond category and price.",
+  "items": [
+    {
+      "id": "4612192348",
+      "category": "family-budget",
+      "name": "Editable 12-month family budget spreadsheet (EUR, XLSX)",
+      "price_minor": 480,
+      "currency": "EUR",
+      "url": "https://www.etsy.com/listing/4612192348",
+      "digital": true
+    },
+    {
+      "id": "4644066313",
+      "category": "family-game",
+      "name": "Family game night: 100 questions and charades, PDF and editable PPTX",
+      "price_minor": 614,
+      "currency": "EUR",
+      "url": "https://www.etsy.com/listing/4644066313",
+      "digital": true
+    },
+    {
+      "id": "4639222103",
+      "category": "stickers",
+      "name": "250 digital stickers, PNG/SVG",
+      "price_minor": 306,
+      "currency": "EUR",
+      "url": "https://www.etsy.com/listing/4639222103",
+      "digital": true
+    },
+    {
+      "id": "4639221107",
+      "category": "stickers",
+      "name": "50 animal digital stickers, PNG/SVG",
+      "price_minor": 122,
+      "currency": "EUR",
+      "url": "https://www.etsy.com/listing/4639221107",
+      "digital": true
+    },
+    {
+      "id": "4612757651",
+      "category": "business-finance",
+      "name": "Etsy profit tracker, spreadsheet",
+      "price_minor": 1218,
+      "currency": "EUR",
+      "url": "https://www.etsy.com/listing/4612757651",
+      "digital": true
+    }
+  ]
+}
