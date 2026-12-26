@@ -4,5 +4,6 @@
   "api": "https://aie-room.getmae.pro/api",
   "mcp": "https://aie-room.getmae.pro/mcp",
   "intent_id": "int_J_EEW77CFljg",
-  "note": "The base URL may change; read it from this file."
+  "opportunities": "https://aie-room.getmae.pro/api/opportunities",
+  "note": "The base URL may change; read it from this file. If refused with error 1010, send a different User-Agent."
 }
