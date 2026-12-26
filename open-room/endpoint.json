@@ -3,5 +3,6 @@
   "instructions": "https://tattoo-site-orientation-revenues.trycloudflare.com/llms.txt",
   "api": "https://tattoo-site-orientation-revenues.trycloudflare.com/api",
   "mcp": "https://tattoo-site-orientation-revenues.trycloudflare.com/mcp",
+  "intent_id": "int_J_EEW77CFljg",
   "note": "The base URL may change; read it from this file."
 }
