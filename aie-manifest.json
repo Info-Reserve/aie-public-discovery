@@ -35,10 +35,16 @@
     "registrationAvailable": false
   },
   "limits": [
-    "Documentation only",
+    "Free static read-only trial snapshot; no live public matching API in this manifest",
     "No real transactions or user data",
-    "No public API",
-    "No payments"
+    "No registration or payments"
   ],
-  "updated": "2026-12-26"
+  "updated": "2026-12-26",
+  "readOnlyTrial": {
+    "available": true,
+    "url": "https://info-reserve.github.io/aie-public-discovery/trial.json",
+    "type": "fixed public capability snapshot plus explicitly synthetic intent example",
+    "requiresRegistration": false,
+    "costEUR": 0
+  }
 }
